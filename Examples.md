@@ -9,5 +9,5 @@ This page contains links to code samples that demonstrate how to use Flee:
 * Using the [calculation engine](https://github.com/mparlak/Flee/wiki/Using-the-Calculation-Engine)
 * Retrieving values from [arrays and collections](https://github.com/mparlak/Flee/wiki/Indexing-arrays-and-collections-in-expressions)
 * [Culture](https://github.com/mparlak/Flee/wiki/Culture-Sensitive-Expressions) sensitive expressions
-* Customizing Flee's parser
+* [Customizing](https://github.com/mparlak/Flee/wiki/Customizing-Parser) Flee's parser
 * Calling functions with a variable number of arguments
