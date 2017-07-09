@@ -6,7 +6,7 @@ This page contains links to code samples that demonstrate how to use Flee:
 * Using [Variables](https://github.com/mparlak/Flee/wiki/Expression-Variables) in expressions
 * Using Flee to evaluate [boolean expressions](https://github.com/mparlak/Flee/wiki/Boolean-Expression)
 * Using an expression owner
-* Using the calculation engine
+* Using the [calculation engine](https://github.com/mparlak/Flee/wiki/Using-the-Calculation-Engine)
 * Retrieving values from arrays and collections
 * Culture sensitive expressions
 * Customizing Flee's parser
