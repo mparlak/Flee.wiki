@@ -10,4 +10,4 @@ This page contains links to code samples that demonstrate how to use Flee:
 * Retrieving values from [arrays and collections](https://github.com/mparlak/Flee/wiki/Indexing-arrays-and-collections-in-expressions)
 * [Culture](https://github.com/mparlak/Flee/wiki/Culture-Sensitive-Expressions) sensitive expressions
 * [Customizing](https://github.com/mparlak/Flee/wiki/Customizing-Parser) Flee's parser
-* Calling functions with a variable number of arguments
+* Calling functions with a [variable](https://github.com/mparlak/Flee/wiki/Calling-functions-with-a-variable-number-of-arguments) number of arguments
