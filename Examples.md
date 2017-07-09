@@ -8,6 +8,6 @@ This page contains links to code samples that demonstrate how to use Flee:
 * Using an expression owner
 * Using the [calculation engine](https://github.com/mparlak/Flee/wiki/Using-the-Calculation-Engine)
 * Retrieving values from [arrays and collections](https://github.com/mparlak/Flee/wiki/Indexing-arrays-and-collections-in-expressions)
-* Culture sensitive expressions
+* [Culture](https://github.com/mparlak/Flee/wiki/Culture-Sensitive-Expressions) sensitive expressions
 * Customizing Flee's parser
 * Calling functions with a variable number of arguments
