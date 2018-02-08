@@ -1,4 +1,4 @@
-This page demonstrates how to quickly get started in creating and evaluating expressions. You'll need to add a reference to Ciloci.Flee.dll and import the Ciloci.Flee namespace to be able to compile the code.
+This page demonstrates how to quickly get started in creating and evaluating expressions.
 
 ```csharp
 // Define the context of our expression
